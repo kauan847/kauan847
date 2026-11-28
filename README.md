@@ -23,7 +23,7 @@ Atualmente, estou construindo minha trajetória na área de TI, buscando aprende
 
 ⭐ Sempre aprendendo, evoluindo e buscando novos desafios na área de tecnologia.
 
-<a href="" alt="instagram">
+<a href="https://www.instagram.com/_.silvasxxz_?lqvp=MTRuMGRvMnpyNTFoeg==" alt="instagram">
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4b829eba-8d94-4dc3-a0ee-f7b8a6b192b3" /></a>
 
 
