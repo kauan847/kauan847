@@ -26,3 +26,7 @@ Atualmente, estou construindo minha trajetória na área de TI, buscando aprende
 
 <code><img height="30"
 src="https://raw.githubusercontent.com/github/explore/80688e29a7def2ca1e82350fe8e3517d3494d/topics/javascript.png"></code>
+
+
+
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/edd6d25f-9301-4538-8d95-7c328afa0631" />
