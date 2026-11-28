@@ -23,6 +23,7 @@ Atualmente, estou construindo minha trajetória na área de TI, buscando aprende
 
 ⭐ Sempre aprendendo, evoluindo e buscando novos desafios na área de tecnologia.
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/0912d49c-2513-4f94-9b50-70688890bd11" />
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4b829eba-8d94-4dc3-a0ee-f7b8a6b192b3" />
+<a href="" alt="instagram">
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4b829eba-8d94-4dc3-a0ee-f7b8a6b192b3" /></a>
+
 
